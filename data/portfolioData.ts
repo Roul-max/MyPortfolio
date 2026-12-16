@@ -152,7 +152,7 @@ export const projects: Project[] = [
     problem: 'Campus departments suffer from data fragmentation, relying on disconnected legacy systems that hinder operational scaling and cross-departmental visibility.',
     solution: 'Architected a modular, full-stack MERN ecosystem featuring JWT-secured protected routes, granular RBAC, and highly scalable REST APIs.',
     tech: ['React.js', 'Node.js', 'Express', 'MongoDB', 'Tailwind CSS'],
-    image: '/Aceerp.png',
+    image: '/Screenshot (2228).png',
     github: 'https://github.com/Roul-max/ERP',
     live: 'https://aceerp.vercel.app',
     impact: 'Eliminated operational bottlenecks by delivering a unified, secure dashboard with 100% role-based visibility across all university departments.'
